@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.frame {
+  width: 500px;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.cards {
+  display: grid;
+  grid-auto-flow: column;
+  position: absolute;
+  transition: left 0.5s ease-in-out;
+  left: 0;
+}
+
+.card {
+  width: 500px;
+  height: 500px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.trigger {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 100;
+  transform: translateY(-50%);
+}
+
+.trigger button {
+  width: 50px;
+  height: 50px;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.roundedButton {
+  padding: 10px;
+  border: 2px solid red;
+  border-radius: 50%;
+}
+
+.rounds {
+  position: absolute;
+  display: flex;
+  gap: 5px;
+  z-index: 100;
+  transform: translateX(-50%);
+  left: 50%;
+  bottom: 10px;
+}
+
+.active {
+  background-color: green;
+}
